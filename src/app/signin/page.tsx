@@ -19,7 +19,6 @@ const SignInPage = () => {
       password,
       rememberMe,
     };
-
     console.log("Sign In Data:", formData);
   };
 
@@ -33,7 +32,7 @@ const SignInPage = () => {
 
   return (
     <div className="min-h-screen bg-[#f6f6f6] px-4 py-12">
-      <div className="mx-auto flex max-w-[420px] flex-col items-center">
+      <div className="mx-auto flex max-w-[420px]  mt-3 flex-col items-center">
         <Link
           href="/"
           className="mb-8 flex h-[58px] w-full max-w-[360px] items-center justify-center rounded-md border border-gray-200 bg-white shadow-sm transition hover:shadow"

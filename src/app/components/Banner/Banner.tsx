@@ -4,7 +4,7 @@ import React from "react";
 
 const Banner = () => {
   return (
-    <section className="w-full bg-[#135c69]">
+    <section className="w-full bg-[#135c69] mb-4">
       <div className="mx-auto flex max-w-[1280px] flex-col-reverse items-center justify-between px-6 py-16 md:flex-row">
         <div className="max-w-xl text-white">
           <p className="text-sm font-semibold">Starting at $999.90</p>
