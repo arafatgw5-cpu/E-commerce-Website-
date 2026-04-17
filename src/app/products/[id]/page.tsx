@@ -189,7 +189,7 @@ const ProductDetails = async ({ params }: PageProps) => {
               <span className="rounded bg-blue-100 px-2 py-1">PayPal</span>
               <span className="rounded bg-indigo-100 px-2 py-1">V</span>
             </div>
-
+{/* ok */}
             <p className="text-[18px] font-semibold text-black">
               Guaranteed safe & secure checkout
             </p>
